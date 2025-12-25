@@ -5,25 +5,36 @@ import visitHealHero from '../assets/images/visit-heal-hero-new.jpg';
 export default function VisitHeal() {
   return (
     <div className="bg-[#faf8f5] text-[#1e2a24]">
-      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+      <section className="relative h-[75vh] flex items-center justify-center overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage: `url(${visitHealHero})`,
           }}
         >
-          <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/60"></div>
+          {/* Stronger mist overlay for better text visibility */}
+          <div className="absolute inset-0 bg-[#faf8f5]/65"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#faf8f5]/50 via-[#faf8f5]/30 to-[#faf8f5]/70"></div>
+          {/* Center-focused radial gradient for text backdrop */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(250,248,245,0.5)_0%,_transparent_70%)]"></div>
         </div>
 
-        <div className="relative z-10 text-center px-6 max-w-4xl animate-fade-in">
-          <h1 className="text-6xl md:text-8xl font-light text-white mb-8 leading-relaxed tracking-wide">
-            Visit & Heal
+        <div className="relative z-10 text-center px-4 sm:px-6 max-w-5xl animate-fade-in">
+          {/* Hero text with earthy colors and subtle shadow for readability */}
+          <h1
+            className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-[#3d4a3a] tracking-wide leading-relaxed mb-8 sm:mb-12 md:mb-16"
+            style={{ textShadow: '0 2px 10px rgba(250, 248, 245, 0.8), 0 0 30px rgba(250, 248, 245, 0.6)' }}
+          >
+            <span className="text-[#a86d4d]">Visit</span> & <span className="text-[#a86d4d]">Heal</span>
+            <br />
+            <span className="text-[#3d4a3a]/70">Do Nothing. Just Feel.</span>
           </h1>
-          <p className="text-2xl md:text-3xl font-light italic text-white/80 mb-16 tracking-wide">
-            Do Nothing. Just Feel.
-          </p>
 
-          <button className="px-10 py-4 border-2 border-white/60 text-white font-light tracking-widest text-sm rounded-full hover:bg-white/10 hover:border-white/80 transition-all duration-500">
+          {/* CTA Button with improved visibility */}
+          <button
+            className="px-6 sm:px-8 py-2 sm:py-3 border border-[#3d4a3a]/80 text-[#3d4a3a] font-normal tracking-widest text-[10px] sm:text-xs rounded-full bg-white/40 hover:bg-[#3d4a3a]/10 hover:border-[#3d4a3a] transition-all duration-500 backdrop-blur-sm"
+            style={{ textShadow: '0 1px 3px rgba(250, 248, 245, 0.5)' }}
+          >
             Plan Your Visit
           </button>
         </div>
@@ -66,15 +77,15 @@ export default function VisitHeal() {
         </div>
       </section>
 
-      <section className="py-32 md:py-40 bg-white/40">
+      <section className="py-32 md:py-40 bg-[#c4825a]/[0.07]">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-20">
-            <h2 className="text-5xl md:text-6xl font-light tracking-wide text-[#1a4d2e] mb-6">
+            <h2 className="text-5xl md:text-6xl font-light tracking-wide text-[#a86d4d] mb-6">
               Ready to Experience
               <br />
               Kaley?
             </h2>
-            <p className="text-[#5a6b62] font-light text-lg leading-relaxed">
+            <p className="text-[#8b5a3c] font-light text-lg leading-relaxed">
               Fill in your details below and we'll create the perfect experience for you.
             </p>
           </div>

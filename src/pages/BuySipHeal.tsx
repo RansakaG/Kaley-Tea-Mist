@@ -23,14 +23,24 @@ export default function BuySipHeal() {
             backgroundPosition: 'center 70%',
           }}
         >
-          <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/60"></div>
+          {/* Stronger mist overlay for better text visibility - matching Visit page */}
+          <div className="absolute inset-0 bg-[#faf8f5]/65"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#faf8f5]/50 via-[#faf8f5]/30 to-[#faf8f5]/70"></div>
+          {/* Center-focused radial gradient for text backdrop */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(250,248,245,0.5)_0%,_transparent_70%)]"></div>
         </div>
 
         <div className="relative z-10 text-center px-6 max-w-4xl animate-fade-in">
-          <h1 className="text-5xl md:text-7xl font-light text-white mb-6 leading-relaxed tracking-wide">
-            Buy, Sip & Heal
+          <h1
+            className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-[#3d4a3a] tracking-wide leading-relaxed mb-8 sm:mb-12 md:mb-16"
+            style={{ textShadow: '0 2px 10px rgba(250, 248, 245, 0.8), 0 0 30px rgba(250, 248, 245, 0.6)' }}
+          >
+            <span className="text-[#a86d4d]">Buy</span>, <span className="text-[#a86d4d]">Sip</span> & <span className="text-[#a86d4d]">Heal</span>
           </h1>
-          <p className="text-xl md:text-2xl font-light italic text-white/80 tracking-wide">
+          <p
+            className="text-xl md:text-2xl font-light italic text-[#3d4a3a]/70 tracking-wide"
+            style={{ textShadow: '0 1px 5px rgba(250, 248, 245, 0.6)' }}
+          >
             Bring the forest home to you
           </p>
         </div>
