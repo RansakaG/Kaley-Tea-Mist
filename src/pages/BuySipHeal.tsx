@@ -36,13 +36,13 @@ export default function BuySipHeal() {
             style={{ textShadow: '0 2px 10px rgba(250, 248, 245, 0.8), 0 0 30px rgba(250, 248, 245, 0.6)' }}
           >
             <span className="text-[#a86d4d]">Buy</span>, <span className="text-[#a86d4d]">Sip</span> & <span className="text-[#a86d4d]">Heal</span>
+            <span
+              className="block text-base sm:text-lg md:text-xl font-light italic text-[#3d4a3a]/70 tracking-wide mt-2"
+              style={{ textShadow: '0 1px 5px rgba(250, 248, 245, 0.6)' }}
+            >
+              Bring the forest home to you
+            </span>
           </h1>
-          <p
-            className="text-xl md:text-2xl font-light italic text-[#3d4a3a]/70 tracking-wide"
-            style={{ textShadow: '0 1px 5px rgba(250, 248, 245, 0.6)' }}
-          >
-            Bring the forest home to you
-          </p>
         </div>
       </section>
 

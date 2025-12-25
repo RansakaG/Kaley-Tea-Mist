@@ -79,7 +79,7 @@ function Home() {
               description="Immerse yourself in our peaceful forest retreat where nature restores your spirit"
               href="/visit"
               bgImage={visitHealCard}
-              accent="from-[#3d4a3a]/80 to-[#2a332d]/90"
+              accent="from-emerald-600/80 to-emerald-900/90"
             />
             <JourneyCardLink
               icon={<Coffee className="w-10 h-10" strokeWidth={1} />}
@@ -87,7 +87,7 @@ function Home() {
               description="Experience the transformative power of organic tea crafted with intention"
               href="/buy"
               bgImage={buySipHealCard}
-              accent="from-[#a86d4d]/80 to-[#7a4f38]/90"
+              accent="from-amber-700/80 to-amber-900/90"
             />
             <JourneyCardLink
               icon={<Heart className="w-10 h-10" strokeWidth={1} />}
@@ -95,7 +95,7 @@ function Home() {
               description="Join a community dedicated to wellness, sustainability, and mindful living"
               href="/connect"
               bgImage={connectHealCard}
-              accent="from-[#5a6b5e]/80 to-[#3d4a3a]/90"
+              accent="from-teal-600/80 to-teal-900/90"
             />
           </div>
         </div>
@@ -258,54 +258,52 @@ function JourneyCardLink({
   return (
     <Link
       to={href}
-      className="group relative h-[420px] md:h-[480px] rounded-3xl overflow-hidden cursor-pointer transform transition-all duration-700 hover:scale-[1.02] hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#1a4d2e]/20"
+      className="group relative h-[420px] md:h-[480px] rounded-3xl overflow-hidden cursor-pointer transform transition-all duration-700 hover:scale-[1.02] hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#1a4d2e]/10 border border-[#1a4d2e]/5"
     >
       {/* Background Image */}
       <div
-        className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+        className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-90"
         style={{ backgroundImage: `url(${bgImage})` }}
       ></div>
 
-      {/* Dark Base Overlay */}
-      <div className="absolute inset-0 bg-black/40"></div>
+      {/* Misty Overlay - Layers for depth and readability */}
+      <div className="absolute inset-0 bg-[#faf8f5]/60 transition-opacity duration-500 group-hover:bg-[#faf8f5]/50"></div>
+      <div className="absolute inset-0 bg-gradient-to-t from-[#faf8f5] via-[#faf8f5]/60 to-transparent"></div>
 
-      {/* Gradient Overlay */}
-      <div className={`absolute inset-0 bg-gradient-to-t ${accent} opacity-80 group-hover:opacity-85 transition-opacity duration-500`}></div>
+      {/* Subtle tint using the accent color for distinctiveness */}
+      <div className={`absolute inset-0 bg-gradient-to-t ${accent} opacity-10 group-hover:opacity-20 transition-opacity duration-500 mix-blend-multiply`}></div>
 
-      {/* Extra Bottom Gradient for Text Readability */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
-
-      {/* Decorative Ring */}
-      <div className="absolute top-6 right-6 w-16 h-16 border border-white/30 rounded-full group-hover:scale-125 group-hover:border-white/50 transition-all duration-700"></div>
+      {/* Decorative Ring - Adapted for light theme */}
+      <div className="absolute top-6 right-6 w-16 h-16 border border-[#1a4d2e]/10 rounded-full group-hover:scale-125 group-hover:border-[#1a4d2e]/20 transition-all duration-700"></div>
 
       {/* Content */}
       <div className="absolute inset-0 flex flex-col justify-end p-8">
         {/* Icon with glow effect */}
         <div className="mb-6 relative">
-          <div className="absolute inset-0 bg-white/20 rounded-full blur-xl scale-150 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-          <div className="relative text-white group-hover:text-white transition-colors duration-500 group-hover:scale-110 transform transition-transform duration-500 drop-shadow-lg">
+          <div className="absolute inset-0 bg-[#1a4d2e]/5 rounded-full blur-xl scale-150 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div className="relative text-[#1a4d2e] group-hover:text-[#2a5e3e] transition-colors duration-500 group-hover:scale-110 transform transition-transform duration-500 drop-shadow-sm">
             {icon}
           </div>
         </div>
 
         {/* Title */}
-        <h3 className="text-2xl md:text-3xl font-light text-white mb-4 tracking-wide group-hover:translate-x-1 transition-transform duration-500 drop-shadow-lg">
+        <h3 className="text-2xl md:text-3xl font-light text-[#1a4d2e] mb-4 tracking-wide group-hover:translate-x-1 transition-transform duration-500">
           {title}
         </h3>
 
         {/* Description */}
-        <p className="text-white/90 font-light leading-relaxed text-sm md:text-base max-w-xs drop-shadow-md">
+        <p className="text-[#5a6b62] font-light leading-relaxed text-sm md:text-base max-w-xs">
           {description}
         </p>
 
         {/* CTA */}
-        <div className="mt-6 flex items-center gap-2 text-white/90 group-hover:text-white transition-colors duration-500 drop-shadow-md">
+        <div className="mt-6 flex items-center gap-2 text-[#3d4a3a] group-hover:text-[#1a4d2e] transition-colors duration-500">
           <span className="text-sm tracking-wider font-medium">Begin Your Journey</span>
           <span className="transform group-hover:translate-x-2 transition-transform duration-500">→</span>
         </div>
 
         {/* Bottom accent line */}
-        <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-white/0 via-white/40 to-white/0 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-700"></div>
+        <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#1a4d2e]/0 via-[#1a4d2e]/20 to-[#1a4d2e]/0 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-700"></div>
       </div>
     </Link>
   );

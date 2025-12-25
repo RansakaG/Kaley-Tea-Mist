@@ -26,8 +26,7 @@ export default function VisitHeal() {
             style={{ textShadow: '0 2px 10px rgba(250, 248, 245, 0.8), 0 0 30px rgba(250, 248, 245, 0.6)' }}
           >
             <span className="text-[#a86d4d]">Visit</span> & <span className="text-[#a86d4d]">Heal</span>
-            <br />
-            <span className="text-[#3d4a3a]/70">Do Nothing. Just Feel.</span>
+            <span className="block text-base sm:text-lg md:text-xl text-[#3d4a3a]/70 mt-2">Do Nothing. Just Feel.</span>
           </h1>
 
           {/* CTA Button with improved visibility */}

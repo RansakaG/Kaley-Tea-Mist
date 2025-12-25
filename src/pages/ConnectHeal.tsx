@@ -10,12 +10,18 @@ export default function ConnectHeal() {
             {/* Hero Section */}
             <section className="pt-40 pb-24 px-6">
                 <div className="max-w-4xl mx-auto text-center">
-                    <h1 className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-normal tracking-wide text-[#1a4d2e] mb-8 leading-relaxed">
-                        Connect & Heal
+                    <h1
+                        className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-[#3d4a3a] tracking-wide leading-relaxed mb-8 sm:mb-12 md:mb-16"
+                        style={{ textShadow: '0 2px 10px rgba(250, 248, 245, 0.8), 0 0 30px rgba(250, 248, 245, 0.6)' }}
+                    >
+                        <span className="text-[#1a4d2e]">Connect</span> <span className="text-[#a86d4d]">&</span> <span className="text-[#1a4d2e]">Heal</span>
+                        <span
+                            className="block text-base sm:text-lg md:text-xl font-light italic text-[#5a6b62] tracking-wide mt-2"
+                            style={{ textShadow: '0 1px 5px rgba(250, 248, 245, 0.6)' }}
+                        >
+                            We are always overjoyed when someone wants to connect and heal together.
+                        </span>
                     </h1>
-                    <p className="text-xl md:text-2xl font-light text-[#5a6b62] leading-loose max-w-2xl mx-auto">
-                        We are always overjoyed when someone wants to connect and heal together.
-                    </p>
                 </div>
             </section>
 
